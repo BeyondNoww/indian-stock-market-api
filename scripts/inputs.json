@@ -1,0 +1,658 @@
+{
+  "pathDefaults": {
+    "q": "RELIANCE",
+    "symbol": "RELIANCE",
+    "index": "NIFTY 50"
+  },
+  "routes": {
+    "/buckets/{bucket}": {
+      "path": {
+        "bucket": "credit-rating"
+      },
+      "query": {
+        "days": 30
+      }
+    },
+    "/calendar": {
+      "query": {
+        "from": "{today}",
+        "to": "{today+34d}",
+        "limit": 25
+      }
+    },
+    "/calls": {
+      "query": {
+        "quarter": "q2-fy27",
+        "limit": 10
+      }
+    },
+    "/changes/filings": {
+      "query": {
+        "since": "{today-3d}T00:00:00Z",
+        "document_type": "transcript,presentation",
+        "limit": 5
+      }
+    },
+    "/changes/financials": {
+      "query": {
+        "since": "{today-3d}T00:00:00Z",
+        "limit": 10
+      }
+    },
+    "/changes/shareholding": {
+      "query": {
+        "since": "{today-3d}T00:00:00Z",
+        "limit": 10
+      }
+    },
+    "/compare-indices": {
+      "query": {
+        "indices": "NIFTY 50,NIFTY BANK",
+        "days": 90
+      }
+    },
+    "/context/mechanisms": {
+      "query": {
+        "factor": "crude_oil"
+      }
+    },
+    "/fii-dii": {
+      "query": {
+        "from": "{today-26d}",
+        "to": "{today-1d}"
+      }
+    },
+    "/fii-dii/sectors": {
+      "query": {
+        "from": "{today-17d}",
+        "to": "{today-1d}"
+      }
+    },
+    "/fo-participant-activity": {
+      "query": {
+        "days": 30
+      }
+    },
+    "/fpi/sectors": {
+      "query": {
+        "from": "{today-118d}",
+        "instrument": "equity"
+      }
+    },
+    "/glossary": {
+      "query": {
+        "term": "pe,market_cap"
+      }
+    },
+    "/index-events": {
+      "query": {
+        "index": "NIFTY 50",
+        "from": "{today-695d}"
+      }
+    },
+    "/index-events/flow": {
+      "query": {
+        "query": "RELIANCE",
+        "index": "NIFTY 50"
+      }
+    },
+    "/index-events/study": {
+      "query": {
+        "index": "NIFTY 50",
+        "change_type": "add",
+        "limit": 20
+      }
+    },
+    "/index-valuations/{index}": {
+      "path": {
+        "index": "NIFTY 50"
+      },
+      "query": {
+        "from": "{today-57d}"
+      }
+    },
+    "/india-vix": {
+      "query": {
+        "from": "{today-26d}"
+      }
+    },
+    "/indices/{index}/constituents": {
+      "path": {
+        "index": "NIFTY 50"
+      },
+      "query": {
+        "limit": 50
+      }
+    },
+    "/indices/{index}/heatmap": {
+      "path": {
+        "index": "NIFTY 50"
+      },
+      "query": {
+        "limit": 50
+      }
+    },
+    "/insider-trades": {
+      "query": {
+        "days": 30,
+        "category": "promoters",
+        "side": "trades",
+        "limit": 20
+      }
+    },
+    "/ipos": {
+      "query": {
+        "status": "listed",
+        "limit": 10
+      }
+    },
+    "/ipos/{id}": {
+      "path": {
+        "id": "1"
+      }
+    },
+    "/macro/fx-rates": {
+      "query": {
+        "currency_pair": "USD/INR",
+        "from": "{today-26d}"
+      }
+    },
+    "/macro/indicators": {
+      "query": {
+        "dataset": "cpi",
+        "from": "2025-01",
+        "limit": 24
+      }
+    },
+    "/market-breadth": {
+      "query": {
+        "from": "{today-26d}"
+      }
+    },
+    "/market-cap": {
+      "query": {
+        "symbol": "RELIANCE",
+        "days": 30
+      }
+    },
+    "/market-fii-dii-flow": {
+      "query": {
+        "from": "{today-26d}",
+        "to": "{today-1d}"
+      }
+    },
+    "/market-ranking": {
+      "query": {
+        "metric": "turnover",
+        "direction": "desc",
+        "limit": 10
+      }
+    },
+    "/market-share": {
+      "query": {
+        "symbol": "RELIANCE",
+        "limit": 10
+      }
+    },
+    "/market/bulk-block-deals": {
+      "query": {
+        "date": "{today-3d}",
+        "limit": 20
+      }
+    },
+    "/names/resolve": {
+      "query": {
+        "q": "Jio"
+      },
+      "body": {
+        "names": [
+          "Jio",
+          "Tata Motors"
+        ]
+      }
+    },
+    "/policy/subjects": {
+      "query": {
+        "q": "RELIANCE"
+      }
+    },
+    "/securities": {
+      "query": {
+        "limit": 5
+      }
+    },
+    "/policy/decisions": {
+      "query": {
+        "kind": "rate"
+      }
+    },
+    "/policy/quantities": {
+      "query": {
+        "key": "rbi.repo_rate",
+        "history": true
+      }
+    },
+    "/presets/{name}": {
+      "path": {
+        "name": "low_price_to_earnings"
+      }
+    },
+    "/price-band-hits": {
+      "query": {
+        "direction": "all",
+        "limit": 20
+      }
+    },
+    "/quotes": {
+      "query": {
+        "symbols": "RELIANCE,TCS,INFY"
+      }
+    },
+    "/reports/{symbol}": {
+      "path": {
+        "symbol": "RELIANCE"
+      }
+    },
+    "/results-calendar": {
+      "query": {
+        "days": 30,
+        "limit": 10
+      }
+    },
+    "/results-reactions": {
+      "query": {
+        "index": "NIFTY 50",
+        "date_from": "{today-30d}",
+        "limit": 20
+      }
+    },
+    "/screen": {
+      "query": {
+        "pe_max": 20,
+        "roe_min": 0.15,
+        "sort_by": "market_cap",
+        "limit": 10
+      }
+    },
+    "/screen/conditions": {
+      "body": {
+        "query": "Return on capital employed > 22% AND Market Capitalization > 500",
+        "dialect": "screener"
+      }
+    },
+    "/screen/explain": {
+      "body": {
+        "query": "Return on capital employed > 22% AND Market Capitalization > 500",
+        "company": "RELIANCE",
+        "dialect": "screener"
+      }
+    },
+    "/screen/field-stats": {
+      "query": {
+        "metric_ids": "pe,roce,market_cap",
+        "bins": 10
+      }
+    },
+    "/screen/query": {
+      "body": {
+        "query": "Return on capital employed > 22% AND Market Capitalization > 500",
+        "dialect": "screener",
+        "sort_by": "market_cap",
+        "order": "desc",
+        "limit": 10,
+        "include_condition_counts": true
+      }
+    },
+    "/screen/trends": {
+      "body": {
+        "isins": [
+          "INE002A01018",
+          "INE467B01029"
+        ],
+        "metric": "revenue",
+        "quarters": 4
+      }
+    },
+    "/search": {
+      "query": {
+        "q": "reliance",
+        "limit": 5
+      }
+    },
+    "/search/activity": {
+      "query": {
+        "query": "jewellery",
+        "limit": 10
+      }
+    },
+    "/sectors": {
+      "query": {
+        "grain": "sector"
+      }
+    },
+    "/sectors/{sector}": {
+      "path": {
+        "sector": "Energy"
+      },
+      "query": {
+        "grain": "sector"
+      }
+    },
+    "/security-history/{symbol}": {
+      "path": {
+        "symbol": "RELIANCE"
+      },
+      "query": {
+        "days": 10
+      }
+    },
+    "/stock-vs-index/{symbol}": {
+      "path": {
+        "symbol": "RELIANCE"
+      },
+      "query": {
+        "index": "Nifty 50",
+        "days": 90
+      }
+    },
+    "/stocks/{q}/brsr": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "years": 3
+      }
+    },
+    "/stocks/{q}/bulk-block-deals": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "days": 1825,
+        "limit": 10
+      }
+    },
+    "/stocks/{q}/calls": {
+      "path": {
+        "q": "RELIANCE"
+      }
+    },
+    "/stocks/{q}/calls/{quarter}": {
+      "path": {
+        "q": "RELIANCE",
+        "quarter": "q2-fy27"
+      }
+    },
+    "/stocks/{q}/corporate-actions": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "years": 5
+      }
+    },
+    "/stocks/{q}/delivery-trends": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "days": 90
+      }
+    },
+    "/stocks/{q}/derivatives-positioning": {
+      "path": {
+        "q": "RELIANCE"
+      }
+    },
+    "/stocks/{q}/disclosure-search": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "search_text": "dividend",
+        "limit": 5
+      }
+    },
+    "/stocks/{q}/dividends": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "years": 5
+      }
+    },
+    "/stocks/{q}/documents": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "days": 365,
+        "limit": 20
+      }
+    },
+    "/stocks/{q}/events": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "days": 30
+      }
+    },
+    "/stocks/{q}/exposures": {
+      "path": {
+        "q": "CAPACITE"
+      }
+    },
+    "/stocks/{q}/fii-activity": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "days": 90
+      }
+    },
+    "/stocks/{q}/fii-flow": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "days": 90
+      }
+    },
+    "/stocks/{q}/filings/{news_id}/context": {
+      "path": {
+        "q": "RELIANCE",
+        "news_id": "e415860f-9a80-4f00-aef6-d2399ad9e1e7"
+      }
+    },
+    "/stocks/{q}/filings/{news_id}/extract": {
+      "path": {
+        "q": "RELIANCE",
+        "news_id": "e415860f-9a80-4f00-aef6-d2399ad9e1e7"
+      }
+    },
+    "/stocks/{q}/filings/{news_id}/pages/{page}": {
+      "path": {
+        "q": "RELIANCE",
+        "news_id": "e415860f-9a80-4f00-aef6-d2399ad9e1e7",
+        "page": "1"
+      }
+    },
+    "/stocks/{q}/financial-trends": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "period_type": "quarterly",
+        "limit": 8,
+        "statement_type": "auto"
+      }
+    },
+    "/stocks/{q}/financials": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "period_type": "quarterly",
+        "limit": 4,
+        "statement_type": "consolidated"
+      }
+    },
+    "/stocks/{q}/financials/versions": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "period_type": "quarterly",
+        "limit": 10
+      }
+    },
+    "/stocks/{q}/guidance": {
+      "path": {
+        "q": "INFY"
+      }
+    },
+    "/stocks/{q}/identity-history": {
+      "path": {
+        "q": "RELIANCE"
+      }
+    },
+    "/stocks/{q}/macro-exposures": {
+      "path": {
+        "q": "CAPACITE"
+      }
+    },
+    "/stocks/{q}/operating-metrics": {
+      "path": {
+        "q": "MARUTI"
+      },
+      "query": {
+        "latest_only": true
+      }
+    },
+    "/stocks/{q}/page": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "limit": 40
+      }
+    },
+    "/stocks/{q}/peers": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "limit": 8
+      }
+    },
+    "/stocks/{q}/pledge-trend": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "limit": 12
+      }
+    },
+    "/stocks/{q}/price-history": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "days": 30,
+        "interval": "daily",
+        "adjusted": false
+      }
+    },
+    "/stocks/{q}/profile": {
+      "path": {
+        "q": "RELIANCE"
+      }
+    },
+    "/stocks/{q}/quote": {
+      "path": {
+        "q": "RELIANCE"
+      }
+    },
+    "/stocks/{q}/records": {
+      "path": {
+        "q": "ADANIPORTS"
+      },
+      "query": {
+        "type": "rating_action",
+        "limit": 10
+      }
+    },
+    "/stocks/{q}/relevant-peers": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "purpose": "valuation",
+        "limit": 8
+      }
+    },
+    "/stocks/{q}/report": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "days": 90
+      }
+    },
+    "/stocks/{q}/returns": {
+      "path": {
+        "q": "RELIANCE"
+      }
+    },
+    "/stocks/{q}/scorecard": {
+      "path": {
+        "q": "RELIANCE"
+      }
+    },
+    "/stocks/{q}/shareholding": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "limit": 8
+      }
+    },
+    "/stocks/{q}/shareholding/versions": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "limit": 10
+      }
+    },
+    "/stocks/{q}/technical-indicators": {
+      "path": {
+        "q": "RELIANCE"
+      }
+    },
+    "/stocks/{q}/valuation-history": {
+      "path": {
+        "q": "RELIANCE"
+      },
+      "query": {
+        "days": 365,
+        "interval": "weekly"
+      }
+    },
+    "/tags/vocabulary": {
+      "query": {
+        "family": "activity",
+        "limit": 20
+      }
+    },
+    "/top-movers": {
+      "query": {
+        "index": "NIFTY 500",
+        "metric": "pct_change",
+        "direction": "desc",
+        "limit": 10
+      }
+    }
+  }
+}
